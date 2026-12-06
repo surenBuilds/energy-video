@@ -1,0 +1,6 @@
+{
+  "name": "Աշտարակ · Էներգախնայողության մշակույթ",
+  "description": "Ինտերակտիվ վավերագրական ֆիլմի սցենար, կադրերի նվագարկիչ, էներգախնայողության մոդել և ԱԲ տեսանյութի պրոմտեր Աշտարակ համայնքի համար։",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
